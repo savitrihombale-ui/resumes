@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Smitha C Naik</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Shared Navigation Bar -->
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Main Navigation">
+      <a href="index.html" class="brand">Smitha C <span>Naik</span></a>
+
+      <div class="nav-controls">
+        <button type="button" id="theme-toggle" class="btn-outline">Dark Mode</button>
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle Menu">&#9776;</button>
+      </div>
+
+      <ul id="nav-links" class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="biodata.html">Bio-data</a></li>
+        <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container fade-in">
+    <h1 class="page-title">Contact</h1>
+    <p class="page-subtitle">Get in touch or test the jQuery-validated contact form.</p>
+
+    <section class="grid-2">
+      <!-- Contact Info Card -->
+      <div class="card">
+        <h2>Contact Information</h2>
+        <p><strong>Name:</strong> Smitha C Naik</p>
+        <p><strong>College:</strong> PESITM, Shivamogga</p>
+        <p><strong>Email:</strong> <a href="mailto:smitacnaik27@gmail.com">smitacnaik27@gmail.com</a></p>
+        <p><strong>Phone:</strong> <a href="tel:7676878001">7676878001</a></p>
+      </div>
+
+      <!-- Contact Form Card -->
+      <div class="card">
+        <h2>Send a Message</h2>
+
+        <div class="demo-notice" role="note">
+          <strong>Demo Notice:</strong> This contact form is a client-side jQuery validation demo
+          only. No backend server is connected, so submitting the form will not actually send an email.
+        </div>
+
+        <form id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name">
+            <span id="name-error" class="error-msg"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email">
+            <span id="email-error" class="error-msg"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Enter subject">
+            <span id="subject-error" class="error-msg"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Write your message (min 10 characters)"></textarea>
+            <span id="message-error" class="error-msg"></span>
+          </div>
+
+          <button type="submit" class="btn-primary">Submit Demo Form</button>
+          <div id="form-status" style="display: none;" role="status"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <p>&copy; 2026 Smitha C Naik (4PM24CS152) &mdash; 5th Sem Web Technology Lab (BCSL504)</p>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="education.html">Education</a>
+      <a href="skills.html">Skills</a>
+      <a href="projects.html">Projects</a>
+      <a href="biodata.html">Bio-data</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </footer>
+
+  <!-- jQuery CDN and Custom Script -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
